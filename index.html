@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *
+{
+    padding: 0;
+    margin: 0;
+    border-radius: 0;
+}
+
+body{
+  
+    font:15px/1.5  Arial, Helvetica, sans-serif;
+    padding: 0;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+.continar
+{
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+ul{
+    margin: 0;
+    padding: 0;
+}
+
+.button-1
+{
+    height: 38px;
+    background: #e8491d;
+    border: 0;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: #ffffff;
+
+}
+
+header{
+    background-color: #35424a;
+    color: #ffffff;
+    padding-top:30px;
+    min-height: 70px;
+    border-bottom: #e8491d 3px solid;
+}
+
+header a{
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size:16px ;
+}
+
+header li{
+    float: left;
+    display: inline;
+    padding: 0 20px 0 20px;
+}
+
+header #next
+{
+    float: left;
+}
+
+header #next h1{
+    margin: 0;
+}
+
+header nav
+{
+    float: right;
+    margin-top: 10px;
+}
+
+header .hightlight, header .current a{
+    color:#e8491d;
+    font-weight:bold;
+}
+
+header .current a:hover{
+    color: #cccccc;
+    font-weight: bold;
+
+}
+
+#show
+{
+    min-height: 400px;
+    background: url('https://images.pexels.com/photos/9783812/pexels-photo-9783812.jpeg') no-repeat 0 -400px;
+    background-size: cover;
+    background-position: center;
+    color:#ffffff;
+
+
+}
+
+#show h1{
+    margin-top: 100px;
+    font-size: 55px;;
+    margin-bottom: 10px;
+}
+
+#show p{
+    font-size: 20px;
+}
+
+#news
+{
+    padding: 15px;
+    color: #ffffff;
+    background-color: #35424a;
+}
+
+#news h1{
+    float: left;
+}
+
+#news form{
+    float: right;
+    margin-top: 15px;
+}
+
+#news input[type="email"]
+{
+    padding: 4px;
+    height: 25px;
+    width: 250px;
+     
+}
+
+#box
+{
+    margin-top: 20px;
+}
+
+#box .boxss
+{
+    float: left;
+    width: 30%;
+    text-align: center;
+    padding: 10px;
+}
+
+#box .boxss img{
+    width: 90px;
+ 
+}
+
+footer{
+    padding: 20px;
+    margin-top: 20px;
+    color: white;
+    background-color: #e8491d;
+    text-align: center;
+}
+
+
+@media(max-width:768px)
+{
+    header #next,
+    header nav,
+    header nav li,
+    #news h1,
+    #news form,
+    #box .boxss
+    
+    {
+        float: none;
+        text-align: center;
+        width: 100%;
+    }
+
+    header
+    {
+        padding-bottom: 20px;
+    }
+
+    #show h1 
+    {
+        padding-top: 40px;
+    }
+
+    #news .button-1{
+        display: block;
+        width: 100%;
+    }
+
+    #news form input[type ="email"]
+    {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="continar">
+            <div id="next">
+                <h2><span class="hightlight">Mithun</span> web design</h2>
+
+            </div>
+            <nav>
+            <ul>
+                <li class="current"><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="index.html">services</a></li>
+            </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <section id="show">
+        <div class="continar">
+
+            <h1>MSR  Proessional Web Designer</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur esse nobis accusamus ipsam temporibus dolorem commodi necessitatibus nisi consequatur dolores.</p>
+
+        </div>
+
+    </section>
+
+    <section  id="news">
+        <div class="continar">
+            <h1>Subscribe to our Newsletter</h1>
+            <form>
+                <input type="email" placeholder="enter your email">
+                <button type="submit" class="button-1">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+
+    <section id="box">
+        <div class="continar">
+            <div class="boxss">
+                <img src="https://static.vecteezy.com/system/resources/previews/001/416/705/non_2x/html5-emblem-orange-shield-and-white-text-vector.jpg" alt="" width="200px" height="95px">
+                <h3>HTML5 MARCUP</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tenetur ab, beatae voluptatibus praesentium voluptate ratione?</p>
+            </div>
+            <div class="boxss">
+                <img src="data:image/png;base64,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" alt="">
+                <h3>CSS STYLING</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tenetur ab, beatae voluptatibus praesentium voluptate ratione?</p>
+            </div>
+            <div class="boxss">
+                <img src="data:image/png;base64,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" alt="">
+                <h3>GRAPIC DESIGNER</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tenetur ab, beatae voluptatibus praesentium voluptate ratione?</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>mithun web Design, copyright  &copy; 2025 </p>
+    </footer>
+</body>
+</html>
